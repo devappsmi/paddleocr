@@ -25,6 +25,8 @@ English | [简体中文](./readme/README_cn.md) | [繁體中文](./readme/README
 </div>
 
 
+
+
 **PaddleOCR converts documents and images into structured, LLM-ready data (JSON/Markdown) with industry-leading accuracy. With 70k+ Stars and trusted by top-tier projects like Dify, RAGFlow, and Cherry Studio, PaddleOCR is the bedrock for building intelligent RAG and Agentic applications.**
 
 
@@ -266,4 +268,3 @@ This project is released under the [Apache 2.0 license](LICENSE).
       url={https://arxiv.org/abs/2601.21957}, 
 }
 ```
-
